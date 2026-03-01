@@ -1,0 +1,5 @@
+run_id,retrieval_mode,use_rerank,n_queries,avg_groundedness,avg_citation_precision,avg_overall
+eval_hybrid_rerank_2026-02-16T032017,hybrid,True,20,3.2,3.45,3.33
+eval_hybrid_norerank_2026-02-16T032150,hybrid,False,20,3.2,3.65,3.42
+eval_hybrid_rerank_2026-02-16T032413,hybrid,True,20,3.2,3.55,3.38
+eval_hybrid_norerank_2026-02-16T032548,hybrid,False,20,3.25,3.6,3.42

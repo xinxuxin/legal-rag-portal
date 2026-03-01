@@ -1,0 +1,36 @@
+# Phase 2 - Research-Grade RAG for LegalTech
+# Core
+openai>=1.12.0
+anthropic>=0.18.0
+python-dotenv>=1.0.0
+
+# PDF / document parsing
+pdfplumber>=0.11.0
+pdfminer.six>=20231228
+
+# Embeddings & vector store
+sentence-transformers>=2.5.0
+faiss-cpu>=1.7.4
+
+# Hybrid retrieval (BM25)
+rank-bm25>=0.2.2
+
+# Reranking (enhancement)
+# cross-encoder uses sentence-transformers
+
+# Evaluation
+rouge-score>=0.1.2
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Utilities
+tqdm>=4.66.0
+jsonlines>=4.0.0
+tiktoken>=0.6.0
+
+# Phase 3 - Personal Research Portal UI
+streamlit>=1.31.0
+tabulate>=0.9.0
+
+# Auto-acquisition script dependencies
+python-slugify>=8.0.0

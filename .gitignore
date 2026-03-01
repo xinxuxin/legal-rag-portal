@@ -1,0 +1,22 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model caches (download on demand)
+*.bin
+*.onnx
+
+# Logs are tracked but can be regenerated
+# logs/*.jsonl

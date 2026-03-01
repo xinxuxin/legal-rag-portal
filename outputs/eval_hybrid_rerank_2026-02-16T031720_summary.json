@@ -1,0 +1,19 @@
+{
+  "run_id": "eval_hybrid_rerank_2026-02-16T031720",
+  "model": "gpt-4o",
+  "retrieval_mode": "hybrid",
+  "use_rerank": true,
+  "timestamp": "2026-02-16T03:17:20.678293+00:00",
+  "total_queries": 20,
+  "successful_queries": 20,
+  "failed_queries": 0,
+  "avg_groundedness": 3.2,
+  "avg_citation_precision": 2.4,
+  "avg_overall": 2.8,
+  "direct_avg_groundedness": 3.5,
+  "direct_avg_citation_precision": 2.7,
+  "synthesis_avg_groundedness": 2.6,
+  "synthesis_avg_citation_precision": 1.6,
+  "edge_avg_groundedness": 3.2,
+  "edge_avg_citation_precision": 2.6
+}

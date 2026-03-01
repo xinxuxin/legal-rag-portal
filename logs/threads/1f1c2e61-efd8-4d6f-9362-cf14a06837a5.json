@@ -1,0 +1,67 @@
+{
+  "thread_id": "1f1c2e61-efd8-4d6f-9362-cf14a06837a5",
+  "query": "Is there evidence in the corpus that AI-generated legal research has been accepted without issue by any court?",
+  "answer": "No evidence found in the corpus for this claim. Suggested next step: Review additional legal case databases or court records to identify instances where AI-generated legal research has been accepted without issue by any court.",
+  "model": "gpt-4o",
+  "retrieval_mode": "hybrid",
+  "use_rerank": true,
+  "context_chunks": [
+    {
+      "chunk_id": "AIIndex2025_chunk_0031",
+      "source_id": "AIIndex2025",
+      "locator": {
+        "page": 16,
+        "section": "conclusion. A majority of participants expressed support for the UCS’s purchase of the AI-",
+        "para": 3
+      }
+    },
+    {
+      "chunk_id": "AIIndex2025_chunk_0129",
+      "source_id": "AIIndex2025",
+      "locator": {
+        "page": 82,
+        "section": "APPENDIX 7",
+        "para": 0
+      }
+    },
+    {
+      "chunk_id": "Andreoni2025_chunk_0001",
+      "source_id": "Andreoni2025",
+      "locator": {
+        "page": 1,
+        "section": "Introduction",
+        "para": 0
+      }
+    },
+    {
+      "chunk_id": "AIIndex2025_chunk_0194",
+      "source_id": "AIIndex2025",
+      "locator": {
+        "page": 117,
+        "section": "APPENDIX 8",
+        "para": 14
+      }
+    },
+    {
+      "chunk_id": "Browning2024_chunk_0043",
+      "source_id": "Browning2024",
+      "locator": {
+        "page": 22,
+        "section": "2024] LET’S CHAT ABOUT CHATGPT 347",
+        "para": 0
+      }
+    }
+  ],
+  "grounding_report": {
+    "valid_citations": [],
+    "invalid_citations": [],
+    "citation_count": 0,
+    "all_valid": true,
+    "has_refusal": true,
+    "warnings": [],
+    "word_count": 35,
+    "grounding_pass": true
+  },
+  "timestamp": "2026-02-19T04:08:10.956596+00:00",
+  "artifacts": null
+}

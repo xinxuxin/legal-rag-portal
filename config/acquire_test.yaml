@@ -1,0 +1,36 @@
+# Test configuration with relaxed filters
+# Run with: python scripts/acquire_sources.py --config config/acquire_test.yaml --dry-run
+
+out_dir: data/raw
+manifest_path: data/data_manifest.csv
+log_dir: logs
+
+# Paper acquisition (relaxed filters for testing)
+papers:
+  provider: openalex
+  queries:
+    - "large language model"  # Broader query
+  year_from: 2023              # More recent
+  max_per_query: 5             # Just a few
+  require_open_access: true
+  require_peer_review_proxy: false  # Relaxed: allow all types
+  tags:
+    - LLM
+    - test
+
+# Skip legal documents for now (requires API key)
+law:
+  provider: courtlistener
+  queries: []  # Empty = skip
+  max_per_query: 0
+  tags: []
+
+dedup:
+  use_doi: true
+  use_url: true
+  use_sha256: true
+  preserve_existing: true
+
+logging:
+  verbose: true
+  save_skipped: true
